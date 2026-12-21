@@ -1,6 +1,7 @@
 
 import { useEffect, useState } from 'react'
 import Countdown from './components/Countdown'
+import MidnightExperience from './sections/MidnightExperience'
 import './App.css'
 
 function App() {
@@ -74,6 +75,8 @@ function App() {
         <span>CREATED FOR A MOMENT IN TIME</span>
         <span>© 2026 — 2027</span>
       </footer>
+
+      <MidnightExperience />
     </main>
   )
 }
