@@ -1,5 +1,6 @@
 
 import { useEffect, useState } from 'react'
+import Countdown from './components/Countdown'
 import './App.css'
 
 function App() {
@@ -21,7 +22,9 @@ function App() {
       <header className="topbar">
         <a className="brand" href="/">
           <span className="brand-symbol">T</span>
-          <span>TIME YEAR <span className="brand-year">26 — 27</span></span>
+          <span>
+            TIME YEAR <span className="brand-year">26 — 27</span>
+          </span>
         </a>
 
         <span className="topbar-label">A PERSONAL TIME CAPSULE</span>
@@ -46,6 +49,8 @@ function App() {
             Every moment has a story.
             Every story deserves a place in time.
           </p>
+
+          <Countdown />
 
           <div className="system-status">
             <span className="status-dot" />
